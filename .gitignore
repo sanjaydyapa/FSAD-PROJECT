@@ -1,0 +1,29 @@
+# Sensitive data and local secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_rsa.pub
+*.secret
+secrets.*
+credentials.*
+
+# Common local artifacts
+*.log
+*.pid
+*.seed
+*.out
+*.err
+.envrc
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

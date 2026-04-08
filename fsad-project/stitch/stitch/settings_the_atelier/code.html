@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings | Academic Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Abel&amp;family=Source+Sans+3:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#07006c",
+                    "on-error": "#ffffff",
+                    "surface": "#faf8ff",
+                    "on-tertiary-fixed": "#301400",
+                    "surface-dim": "#d2d9f4",
+                    "secondary-fixed-dim": "#c0c1ff",
+                    "secondary": "#575992",
+                    "background": "#faf8ff",
+                    "on-primary-fixed-variant": "#2f2ebe",
+                    "on-secondary-fixed-variant": "#404178",
+                    "tertiary-fixed": "#ffdcc5",
+                    "primary-fixed-dim": "#c0c1ff",
+                    "inverse-on-surface": "#eef0ff",
+                    "on-tertiary-container": "#fffbff",
+                    "surface-container": "#eaedff",
+                    "surface-variant": "#dae2fd",
+                    "on-surface-variant": "#464554",
+                    "on-secondary-fixed": "#13144a",
+                    "tertiary": "#904900",
+                    "primary-container": "#6063ee",
+                    "inverse-primary": "#c0c1ff",
+                    "tertiary-fixed-dim": "#ffb783",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#494b83",
+                    "tertiary-container": "#b55d00",
+                    "on-surface": "#131b2e",
+                    "outline": "#767586",
+                    "surface-tint": "#494bd6",
+                    "surface-container-highest": "#dae2fd",
+                    "on-tertiary-fixed-variant": "#703700",
+                    "surface-container-high": "#e2e7ff",
+                    "outline-variant": "#c7c4d7",
+                    "secondary-container": "#bdbefe",
+                    "error-container": "#ffdad6",
+                    "on-background": "#131b2e",
+                    "primary-fixed": "#e1e0ff",
+                    "primary": "#4648d4",
+                    "surface-container-low": "#f2f3ff",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#faf8ff",
+                    "on-primary-container": "#fffbff",
+                    "inverse-surface": "#283044",
+                    "secondary-fixed": "#e1e0ff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Abel", "sans-serif"],
+                    "body": ["Source Sans 3", "sans-serif"],
+                    "label": ["Source Sans 3", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Source Sans 3', sans-serif; }
+        .font-abel { font-family: 'Abel', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .bg-indigo-gradient {
+            background: linear-gradient(135deg, #4648d4 0%, #6063ee 100%);
+        }
+        .glass-panel {
+            background: rgba(250, 248, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary/20">
+<!-- SideNavBar (Shared Component) -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-[#f2f3ff] dark:bg-slate-900 border-none flex flex-col p-6 space-y-8 z-50">
+<div class="flex items-center space-x-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-indigo-gradient flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+</div>
+<div>
+<h1 class="font-abel text-xl tracking-tighter text-[#4648d4]">The Atelier</h1>
+<p class="font-['Source_Sans_3'] text-[10px] uppercase tracking-[0.2em] text-slate-500">Mastery Program</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center space-x-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/40 rounded-xl hover:translate-x-1 transition-all duration-200 font-['Source_Sans_3'] text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Home</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/40 rounded-xl hover:translate-x-1 transition-all duration-200 font-['Source_Sans_3'] text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined">auto_stories</span>
+<span>Courses</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/40 rounded-xl hover:translate-x-1 transition-all duration-200 font-['Source_Sans_3'] text-sm tracking-wide" href="#">
+<span class="material-symbols-outlined">school</span>
+<span>My Learning</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 bg-white dark:bg-slate-800 text-[#4648d4] dark:text-indigo-300 rounded-xl shadow-[0_4px_12px_rgba(70,72,212,0.08)] -translate-y-[2px] transition-all font-['Source_Sans_3'] text-sm tracking-wide font-semibold" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="mt-auto space-y-2">
+<button class="w-full py-3 px-4 rounded-xl bg-indigo-gradient text-white font-semibold text-sm mb-6 shadow-lg shadow-primary/20 flex items-center justify-center space-x-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+<span>New Course</span>
+</button>
+<a class="flex items-center space-x-3 px-4 py-2 text-slate-500 hover:text-primary transition-colors text-xs font-semibold uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined text-lg">contact_support</span>
+<span>Support</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-2 text-slate-500 hover:text-error transition-colors text-xs font-semibold uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined text-lg">logout</span>
+<span>Sign Out</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen">
+<!-- TopNavBar (Shared Component) -->
+<header class="w-full sticky top-0 z-40 bg-[#faf8ff] dark:bg-slate-950/80 backdrop-blur-md flex justify-between items-center px-8 py-4 w-full">
+<div class="flex items-center space-x-8">
+<h2 class="font-abel text-2xl tracking-[0.1em] uppercase text-[#4648d4] dark:text-indigo-400">Settings</h2>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">search</span>
+<input class="bg-surface-container-low border-none rounded-full py-2 pl-10 pr-4 text-sm w-64 focus:ring-2 focus:ring-primary/20 transition-all outline-none" placeholder="Search parameters..." type="text"/>
+</div>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-slate-500 hover:bg-slate-100/50 p-2 rounded-full transition-all duration-300">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-slate-500 hover:bg-slate-100/50 p-2 rounded-full transition-all duration-300">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant/30"></div>
+<div class="flex items-center space-x-3">
+<span class="text-right">
+<p class="text-xs font-bold text-on-surface">Elena Vance</p>
+<p class="text-[10px] text-slate-500">Senior Curator</p>
+</span>
+<img alt="User profile" class="w-10 h-10 rounded-full object-cover ring-2 ring-primary/10" data-alt="portrait of a professional woman with a friendly expression and minimalist aesthetic in a bright studio environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLUiLE9aenJ85SDRuvev4S0CJd3JPVyF6JcUT9OM_5HNu8rqCWKZQmd4C-t3yVLNWQOM7EaEBABVhP0zXQ0tfSofsTHn7ptMsohROk8WDJbk-wA53ddjW3oJUCRcE0W8ZUW4SEUBef2m8uksuX68LYJkTP0cfoxfHpVb6C5CMlCJ8SHf6Ej_jietvY3l9NOJv-DDgsBidHPDoRdoommabrhNvujEIWLOGXcjsB-84v7PLP4-Z08PNie5x3-GdVonJIC5qlDkt1Lkc"/>
+</div>
+</div>
+</header>
+<!-- Settings Grid -->
+<div class="p-12 max-w-6xl mx-auto space-y-16">
+<!-- Section: Profile -->
+<section class="space-y-8">
+<div class="flex items-end justify-between">
+<div class="space-y-1">
+<h3 class="font-abel text-4xl tracking-tight text-on-surface">Personal Profile</h3>
+<p class="text-slate-500 text-lg">Manage your public identity and contact details.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Profile Card (Bento Style) -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-8 shadow-[0_20px_40px_rgba(19,27,46,0.04)] flex flex-col items-center text-center space-y-6">
+<div class="relative group">
+<img alt="Avatar Large" class="w-32 h-32 rounded-full object-cover ring-4 ring-surface-container-low transition-all group-hover:scale-105" data-alt="close-up of a professional woman with neutral expression, soft natural lighting, high-end photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA9e_8pES0hIk8TZ5vJv09Wr1ybdnDq0Z_Rff_JkcM6nU4tsD1Z3TzIuGhcttVDwfx2sTvsDSNJd7Ip4_8HTfr-2z2gWu-lYsfeP7jymQFhNL5FY64X13mt7td-E6--e_nqRz0ylXeRNNjqV-cEio49q05v1yDbohBlDJWk20hFDkw1F63dpwYtTFSWLEiGaEgYQnMfGtTn48TI6L4CaXugPYJVfq3_3xYGpGS19eRbqUhIvOBvygHp8wxImEZYzm5uM-d2YhMvzw"/>
+<button class="absolute bottom-0 right-0 bg-primary text-white p-2 rounded-full shadow-lg border-4 border-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</button>
+</div>
+<div>
+<h4 class="font-semibold text-xl text-on-surface">Elena Vance</h4>
+<p class="text-sm text-slate-400">Member since Autumn 2023</p>
+</div>
+<div class="flex space-x-2">
+<span class="px-3 py-1 bg-surface-container-highest text-primary text-[10px] font-bold uppercase tracking-widest rounded-full">Pro Member</span>
+<span class="px-3 py-1 bg-surface-container-low text-slate-500 text-[10px] font-bold uppercase tracking-widest rounded-full">Curator</span>
+</div>
+</div>
+<!-- Profile Form -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-10 shadow-[0_20px_40px_rgba(19,27,46,0.04)]">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-widest ml-1">Full Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl p-4 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all outline-none" type="text" value="Elena Vance"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-widest ml-1">Email Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl p-4 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all outline-none" type="email" value="elena.vance@atelier.edu"/>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-widest ml-1">Professional Bio</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-xl p-4 text-on-surface focus:ring-2 focus:ring-primary/20 transition-all outline-none" rows="3">Dedicated to the intersection of classical humanities and modern digital structures. Curriculum director for the 'Vellum and Vox' program.</textarea>
+</div>
+<div class="md:col-span-2 flex justify-end">
+<button class="bg-indigo-gradient text-white px-8 py-3 rounded-xl font-semibold shadow-lg shadow-primary/20 active:scale-95 transition-all" type="button">Save Profile</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Section: Security & Preferences -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Security Card -->
+<section class="space-y-6">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">security</span>
+</div>
+<h3 class="font-abel text-3xl tracking-tight">Security</h3>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_20px_40px_rgba(19,27,46,0.04)] space-y-6">
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center space-x-4">
+<span class="material-symbols-outlined text-slate-400">lock</span>
+<div>
+<p class="font-semibold text-sm">Two-Factor Authentication</p>
+<p class="text-xs text-slate-500">Secure your account with SMS codes</p>
+</div>
+</div>
+<button class="w-12 h-6 bg-primary rounded-full relative flex items-center transition-colors">
+<div class="w-4 h-4 bg-white rounded-full absolute right-1"></div>
+</button>
+</div>
+<div class="space-y-4 pt-4">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest">Update Password</p>
+<input class="w-full bg-surface-container-low border-none rounded-xl p-4 text-sm focus:ring-2 focus:ring-primary/20 transition-all outline-none" placeholder="Current password" type="password"/>
+<input class="w-full bg-surface-container-low border-none rounded-xl p-4 text-sm focus:ring-2 focus:ring-primary/20 transition-all outline-none" placeholder="New password" type="password"/>
+<button class="w-full border-2 border-outline-variant/30 text-primary font-bold text-sm py-4 rounded-xl hover:bg-surface-container-low transition-colors uppercase tracking-widest">Update Security</button>
+</div>
+</div>
+</section>
+<!-- Preferences Card -->
+<section class="space-y-6">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">tune</span>
+</div>
+<h3 class="font-abel text-3xl tracking-tight">Preferences</h3>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_20px_40px_rgba(19,27,46,0.04)] space-y-8">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-semibold text-sm">Focus Mode</p>
+<p class="text-xs text-slate-500">Minimize interface distractions during study</p>
+</div>
+<button class="w-12 h-6 bg-surface-dim rounded-full relative flex items-center transition-colors">
+<div class="w-4 h-4 bg-white rounded-full absolute left-1"></div>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<p class="font-semibold text-sm">Email Digest</p>
+<p class="text-xs text-slate-500">Receive a weekly summary of progress</p>
+</div>
+<button class="w-12 h-6 bg-primary rounded-full relative flex items-center transition-colors">
+<div class="w-4 h-4 bg-white rounded-full absolute right-1"></div>
+</button>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/15 space-y-4">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest">Interface Theme</p>
+<div class="grid grid-cols-3 gap-4">
+<button class="flex flex-col items-center p-3 rounded-xl border-2 border-primary bg-surface-container-low transition-all">
+<span class="material-symbols-outlined text-primary mb-1">light_mode</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Light</span>
+</button>
+<button class="flex flex-col items-center p-3 rounded-xl border-2 border-transparent bg-surface-container-low hover:border-outline-variant/30 transition-all">
+<span class="material-symbols-outlined text-slate-400 mb-1">dark_mode</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Dark</span>
+</button>
+<button class="flex flex-col items-center p-3 rounded-xl border-2 border-transparent bg-surface-container-low hover:border-outline-variant/30 transition-all">
+<span class="material-symbols-outlined text-slate-400 mb-1">desktop_windows</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">System</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Task Bar -->
+<footer class="pt-8 border-t border-outline-variant/15 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+<p class="text-xs text-slate-400 font-medium">Last synced: Today at 09:42 AM</p>
+<div class="flex space-x-4">
+<button class="px-6 py-2 rounded-lg text-slate-500 hover:text-on-surface font-semibold text-sm transition-colors">Discard Changes</button>
+<button class="px-8 py-3 bg-on-surface text-white rounded-xl font-bold text-sm shadow-xl active:scale-95 transition-all">Commit All Updates</button>
+</div>
+</footer>
+</div>
+</main>
+<!-- Contextual FAB Suppression: Hiding as per rules for Settings page -->
+</body></html>
